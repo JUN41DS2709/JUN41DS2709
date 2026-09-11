@@ -81,11 +81,7 @@ Driven by curiosity and a passion for cybersecurity, this GitHub serves as a jou
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JUN41DS2709&bg_color=0D1117&color=FFFFFF&line=FF073A&point=FF073A&area=true&area_color=8B0000&title_color=FF073A&hide_border=true"/>
-</p>
+---
 <br><br>
 
 <h2 id="connect" align=''> Connect With Me 🔗</h2>
