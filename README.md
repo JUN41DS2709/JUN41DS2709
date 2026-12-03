@@ -13,7 +13,7 @@
 
 ## Hello, friend.
 
-Driven by curiosity and a passion for cybersecurity, this GitHub serves as a journal of continuous learning. From Purple Teaming and web application security to home labs, CTFs, and security research, every repository represents another lesson learned and another skill developed..
+A cybersecurity enthusiast passionate about understanding how systems work, discovering vulnerabilities, and exploring the art of security. Here, I document my projects, experiments, research, and hands-on learning across networking, web security, penetration testing, and beyond. Always learning, building, breaking, and improving.
 
 
 ## 📊 GitHub Statistics
