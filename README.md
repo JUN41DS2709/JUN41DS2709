@@ -15,59 +15,6 @@
 
 Driven by curiosity and a passion for cybersecurity, this GitHub serves as a journal of continuous learning. From Purple Teaming and web application security to home labs, CTFs, and security research, every repository represents another lesson learned and another skill developed..
 
-<details>
-  <summary>More about me</summary>
-
-- 🟣 Learning to think like an attacker and respond like a defender
-- 🌐 Exploring Web Application Security & Purple Team methodologies
-- 🧪 Turning curiosity into hands-on experience through labs and projects
-- 🐧 Living in the terminal—Linux, networking, Python, and automation
-- 📖 Documenting the journey, because today's notes become tomorrow's experience
-
-</details>
-
-</details>
-<br>
-
----
-
-
-<h2 id="knowledge_skills" align=''> Knowledge & Skills </h2>
-
-<br>
-
-<div style="border: 2px solid #FF073A; border-radius: 10px; padding: 20px; margin-bottom: 20px;">
-  <div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-      <img src="https://img.shields.io/badge/Burp_Suite-FF073A?style=for-the-badge&logo=burp-suite&color=000000" alt="Burp Suite" />
-      <img src="https://img.shields.io/badge/Metasploit-FF073A?style=for-the-badge&logo=metasploit&color=000000" alt="Metasploit" />
-      <img src="https://img.shields.io/badge/Wireshark-FF073A?style=for-the-badge&logo=wireshark&color=000000" alt="Wireshark" />
-      <img src="https://img.shields.io/badge/Networking-FF073A?style=for-the-badge&color=000000" alt="Networking" />
-      <img src="https://img.shields.io/badge/Operating_Systems-FF073A?style=for-the-badge&color=000000" alt="Operating Systems" />
-      <img src="https://img.shields.io/badge/Linux-FF073A?style=for-the-badge&logo=linux&color=000000" alt="Linux" />
-      <img src="https://img.shields.io/badge/Kali_Linux-FF073A?style=for-the-badge&logo=kali-linux&color=000000" alt="Kali Linux" />
-      <img src="https://img.shields.io/badge/Debian-FF073A?style=for-the-badge&logo=debian&color=000000" alt="Debian" />
-      <img src="https://img.shields.io/badge/Ubuntu-FF073A?style=for-the-badge&logo=ubuntu&color=000000" alt="Ubuntu" />
-      <img src="https://img.shields.io/badge/Python-FF073A?style=for-the-badge&logo=python&color=000000" alt="Python" />
-      <img src="https://img.shields.io/badge/C-FF073A?style=for-the-badge&logo=c&color=000000" alt="C" />
-      <img src="https://img.shields.io/badge/HTML5-FF073A?style=for-the-badge&logo=html5&color=000000" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-FF073A?style=for-the-badge&logo=css3&color=000000" alt="CSS3" />
-      <img src="https://img.shields.io/badge/VS_Code-FF073A?style=for-the-badge&logo=visual-studio-code&color=000000" alt="VS Code" />
-    <img src="https://img.shields.io/badge/Nmap-FF073A?style=for-the-badge&logo=nmap&color=000000" alt="Nmap" />
-    <img src="https://img.shields.io/badge/Shodan-FF073A?style=for-the-badge&logo=shodan&color=000000" alt="Shodan" />
-    <img src="https://img.shields.io/badge/TryHackMe-FF073A?style=for-the-badge&logo=tryhackme&color=000000" alt="TryHackMe" />
-<img src="https://img.shields.io/badge/Hack_The_Box-FF073A?style=for-the-badge&logo=hackthebox&color=000000" alt="Hack The Box" />
-<img src="https://img.shields.io/badge/PortSwigger-FF073A?style=for-the-badge&logo=burpsuite&color=000000" alt="PortSwigger" />
-<img src="https://img.shields.io/badge/CTF_Player-FF073A?style=for-the-badge&logo=ctfd&color=000000" alt="CTF Player" />
-    <img src="https://img.shields.io/badge/OSINT-FF073A?style=for-the-badge&logo=hackthebox&color=000000" alt="OSINT" />
-<img src="https://img.shields.io/badge/Red_Team-FF073A?style=for-the-badge&logo=kalilinux&color=000000" alt="Red Team" />
-<img src="https://img.shields.io/badge/Blue_Team-FF073A?style=for-the-badge&logo=wireshark&color=000000" alt="Blue Team" />
-<img src="https://img.shields.io/badge/Bug_Bounty-FF073A?style=for-the-badge&logo=bugcrowd&color=000000" alt="Bug Bounty" />
-<img src="https://img.shields.io/badge/Penetration_Testing-FF073A?style=for-the-badge&logo=kalilinux&color=000000" alt="Pentesting" />
-  </div>
-</div>
-
----
-
 
 ## 📊 GitHub Statistics
 
